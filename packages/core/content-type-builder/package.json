@@ -40,7 +40,7 @@
     "match-sorter": "^4.0.2",
     "pluralize": "^8.0.0",
     "prop-types": "^15.7.2",
-    "qs": "6.11.0",
+    "qs": "6.14.2",
     "react-helmet": "^6.1.0",
     "react-intl": "6.2.8",
     "react-redux": "8.0.5",
