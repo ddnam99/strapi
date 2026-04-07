@@ -39,7 +39,7 @@
     "jwk-to-pem": "2.0.5",
     "koa": "^2.13.4",
     "koa2-ratelimit": "^1.1.2",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "match-sorter": "^4.0.2",
     "prop-types": "^15.7.2",
     "purest": "4.0.2",
