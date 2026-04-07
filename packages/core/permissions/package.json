@@ -26,7 +26,7 @@
   "dependencies": {
     "@casl/ability": "5.4.4",
     "@strapi/utils": "4.7.1",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "sift": "16.0.0"
   },
   "engines": {
